@@ -1,3 +1,5 @@
 [[teetimetoledo.gif]]
 
-Keep track of your golf stats and get detailed course information while you play.  Supports various public courses in the Toledo area.  Available for Android and iOS.
+Tee Time Toledo is an all-in-one golf app for NW Ohio and SE Michigan golfers.  Schedule a tee time at a local course and use the interactive range finder to keep your score, handicap, view a hole flyover video, or check distances.  You can view all previous scorecards and statistics about your golf game. This app features a clean responsive design that is optimized for iPhone and Android phones. It utilizes GPS data to allow golfers to know exactly where they are on a hole, as well as distances to pins, hazards, etc. Inner hole ads provide the course an opportunity to market in-house events or to monetize their share by selling the ad space. The app will connect to the courses home website for video and advertisement assets, and for tee time scheduling
+
+Designs provided by [Flanders Creatives](http://www.flanderscreatives.com/portfolio_page/pale-skin-apparel/)
